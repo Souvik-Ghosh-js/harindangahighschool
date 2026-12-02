@@ -22,7 +22,7 @@ npm run dev
 1. Connect the repository in Netlify. Build settings come from `netlify.toml`.
 2. Site settings → Environment variables: `TURSO_DATABASE_URL`, `TURSO_AUTH_TOKEN`,
    `JWT_SECRET` (48+ random characters), `SITE_URL` (the final public address, e.g.
-   `https://www.harindangahighschool.org.in`).
+   `https://www.harindangahighschool.com`).
 3. Deploy. Content lives in Turso, so redeploys never touch school data.
 
 ## How it fits together
